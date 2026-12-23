@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Allow text selection inside editable inputs and task text */
+input,
+textarea {
+  user-select: text;
+}
+
+/* Subtle widget lift shadow that follows the binder tab silhouette */
+.binder-shadow {
+  filter: drop-shadow(0 12px 24px rgba(15, 23, 42, 0.16))
+    drop-shadow(0 2px 6px rgba(15, 23, 42, 0.08));
+}
+
+/* Delicate ruled notebook texture on the active pastel sheet */
+.paper-sheet {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 35px,
+    var(--sheet-rule) 35px,
+    var(--sheet-rule) 36px
+  );
+  background-position: 0 12px;
+}
+
+/* Compact, unobtrusive scrollbar for the task list */
+.task-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--sheet-scroll) transparent;
+}
+
+.task-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.task-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.task-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--sheet-scroll);
+  border-radius: 9999px;
+}
+
+.task-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: var(--sheet-accent);
+}
