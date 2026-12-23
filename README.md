@@ -2,6 +2,10 @@
 
 Widget leve e discreto de tarefas para Windows inspirado em um fichário físico com abas coloridas. Construído com **Tauri v2**, **React**, **TypeScript**, **Tailwind CSS v4** e **Framer Motion**.
 
+## Aparência
+
+<img width="536" height="500" alt="image" src="https://github.com/user-attachments/assets/91a368a3-db93-41f7-95e5-11d2eccd1f2a" />
+
 ## Recursos
 
 - **Janela flutuante sem bordas (`tauri.conf.json`):** `decorations: false`, `transparent: true`, `shadow: false` (sombra suave via CSS), tamanho inicial `380x500 px` e redimensionável.
